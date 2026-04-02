@@ -1,0 +1,34 @@
+SECTION H: ROUTING
+
+1. Client-side routing
+Switching pages without reloading.
+
+
+2. React Router
+Library for handling routing in React.
+
+
+3. Why routing is needed
+To navigate between pages in SPA.
+
+
+5. Routing vs traditional navigation
+	•	React: no reload
+	•	Traditional: full reload
+
+
+6. Purpose of components
+	•	BrowserRouter: wraps app
+	•	Routes: groups routes
+	•	Route: defines path
+
+
+7. <a> vs <Link>
+	•	<a>  reloads page
+	•	<Link>  no reload (SPA navigation)
+
+
+If you want, I can:
+	•	Turn this into a clean PDF for submission
+	•	Or shorten it into revision notes
+	•	Or add diagrams so you understand faster

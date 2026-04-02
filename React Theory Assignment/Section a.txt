@@ -1,0 +1,51 @@
+SECTION A: Core Concepts
+
+1. What is a JavaScript library?
+A JavaScript library is a collection of pre-written code that developers can use to perform common tasks more easily.
+
+Examples:
+	•	React (UI building)
+	•	jQuery (DOM manipulation)
+	•	Axios (HTTP requests)
+You call a library when you need it.
+
+2. What is a framework?
+A framework is a full structure that dictates how your application is built and organized.
+It controls your app flow.
+
+Examples:
+	•	Angular
+	•	Vue (can act as both)
+	•	Django (backend)
+
+
+3. Difference between library and framework (analogy)
+	•	Library: Like ordering food — you choose what you want.
+	•	Framework: Like a restaurant set menu — it decides how things are served.
+Library = flexibility
+Framework = structure
+
+4. Why React is a library
+React focuses only on building user interfaces (UI), not the full app structure.
+
+You choose tools like routing, state management yourself.
+
+
+5. Why developers use React (5 reasons)
+	1.	Component-based architecture – reusable code
+	2.	Virtual DOM – faster performance
+	3.	Strong community support
+	4.	Reusable UI components
+	5.	Efficient state management
+
+6. What is a Single Page Application (SPA)?
+An SPA loads one HTML page and dynamically updates content without reloading.
+
+
+7. SPA vs traditional website
+	•	SPA: Fast, no page reload
+	•	Traditional: Reloads every page request
+
+
+8. Problem React solves
+React simplifies DOM updates and makes UI changes faster and easier compared to manual JavaScript DOM manipulation.

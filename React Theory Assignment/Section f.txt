@@ -1,0 +1,23 @@
+SECTION F: TOOLS & ENVIRONMENT
+
+1. Vite
+A fast tool for building React apps.
+
+
+2. Build tool
+Tool that prepares code for production.
+
+
+3. Why use Vite
+	•	Faster startup
+	•	Hot reload
+	•	Optimized builds
+
+
+4. Dev server vs web server
+	•	Dev server: For development
+	•	Web server: For production
+
+
+5. Running locally
+Starts a dev server and opens app in browser.

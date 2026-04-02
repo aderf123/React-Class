@@ -1,0 +1,31 @@
+SECTION G: ENV & GIT
+
+1. Environment variable
+Variables stored in .env
+
+
+2. Why use .env
+To store sensitive or configurable data.
+
+
+3. Examples
+	•	API keys
+	•	URLs
+	•	Tokens
+
+
+4. .gitignore
+Tells Git which files not to track.
+
+
+5. Why ignore node_modules
+Too large and can be reinstalled.
+
+6. Other ignored files
+	•	.env
+	•	build folder
+	•	logs
+
+7. Risks
+	•	Exposing secrets
+	•	Large repo size

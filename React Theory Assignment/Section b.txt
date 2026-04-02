@@ -1,0 +1,65 @@
+SECTION B: React Fundamentals
+
+1. What is a component?
+A component is a reusable piece of UI.
+
+
+2. Functional vs Class components
+	•	Functional: Simple, uses hooks
+	•	Class: Older, uses lifecycle methods
+
+
+3. What is JSX?
+JSX is a syntax that allows you to write HTML inside JavaScript.
+
+
+4. Rules of JSX
+	•	Must return one parent element
+	•	Use className instead of class
+	•	Close all tags
+	•	Use {} for JavaScript
+
+
+5. Props vs State
+	•	Props: Passed from parent (read-only)
+	•	State: Managed inside component (changeable)
+
+
+6. What is state?
+State is data that controls how a component behaves and renders.
+
+
+7. How useState works (concept)
+React stores the value and re-renders the component when it changes.
+
+
+8. Event handling in React
+Handled using camelCase and functions.
+
+Example: onClick
+Difference: React uses synthetic events instead of direct DOM events.
+
+
+9. Conditional rendering
+Rendering UI based on conditions.
+Methods:
+	•	if/else
+	•	Ternary operator
+
+
+10. Lists and keys
+Lists display multiple items.
+Keys help React identify each item efficiently.
+
+11. Controlled component
+An input controlled by React state.
+
+
+12. useEffect
+Handles side effects (API calls, timers, etc.)
+
+
+13. Dependency array behavior
+	•	Empty: Runs once
+	•	With values: Runs when values change
+	•	No array: Runs every render

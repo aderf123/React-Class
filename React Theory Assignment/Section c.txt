@@ -1,0 +1,24 @@
+SECTION C: React Internals
+
+1. Virtual DOM
+A lightweight copy of the real DOM.
+
+2. Efficient UI updates
+React compares Virtual DOM with real DOM and updates only changes.
+
+3. Re-rendering
+Updating UI when data changes.
+
+
+4. What triggers re-render
+	•	State changes
+	•	Props changes
+
+5. Advantages of small components
+	•	Easier to manage
+	•	Reusable
+	•	Cleaner code
+
+6. Component reusability
+Using the same component multiple times.
+Saves time and reduces code duplication

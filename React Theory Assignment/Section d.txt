@@ -1,0 +1,27 @@
+SECTION D: Project Structure & Files
+
+1. main.jsx role
+Entry point of the app — renders React to the DOM.
+
+
+2. App.jsx role
+Main component that holds the UI structure.
+
+3. Connection
+main.jsx renders App.jsx.
+
+
+4. components folder
+Stores reusable UI components.
+
+
+5. assets folder
+Stores images, icons, fonts.
+
+
+6. Why store images there
+Keeps project organized and easier to manage.
+
+7. Importing images
+import img from "./assets/image.png";
+<img src={img} />

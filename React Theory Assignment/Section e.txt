@@ -1,0 +1,49 @@
+SECTION E: NPM & PROJECT SETUP
+
+1. What is npm?
+Node Package Manager — used to install libraries.
+
+
+2. package.json purpose
+Stores project info and dependencies.
+
+
+3. Important fields
+	•	name
+	•	version
+	•	scripts
+	•	dependencies
+	•	main
+
+
+4. package-lock.json
+Locks exact versions of installed packages.
+
+
+5. Difference
+	•	package.json → general info
+	•	package-lock.json → exact versions
+
+6. npm install
+Installs all dependencies.
+Difference:
+	•	npm install → installs everything
+	•	npm install axios → installs one package
+
+
+7. npm run
+Runs scripts defined in package.json.
+
+
+8. Start command
+Check scripts section (npm run dev or start)
+
+
+9. scripts role
+Defines commands like start, build.
+
+
+10. Example package (Axios)
+	•	What it does: Fetch API data
+	•	Install: npm install axios
+	•	Appears in: dependencies in package.json
